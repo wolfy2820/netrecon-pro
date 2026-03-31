@@ -1,0 +1,226 @@
+"""Common subdomain prefixes for brute-force discovery."""
+
+SUBDOMAIN_PREFIXES: list[str] = [
+    # --- Core infrastructure ---
+    "www", "www1", "www2", "www3", "www4", "www5",
+    "mail", "mail1", "mail2", "mail3", "mail4", "mail5",
+    "email", "e-mail", "smtp", "smtp1", "smtp2", "imap", "pop", "pop3",
+    "webmail", "owa", "exchange", "autodiscover", "autoconfig",
+    "mx", "mx0", "mx1", "mx2", "mx3", "mx4", "mta", "relay", "relay1",
+    "ns", "ns1", "ns2", "ns3", "ns4", "ns5", "dns", "dns1", "dns2", "dns3",
+    "ftp", "ftp1", "ftp2", "sftp", "ftps", "files", "file",
+    "ssh", "shell", "terminal", "bastion", "jump",
+
+    # --- Web applications ---
+    "app", "app1", "app2", "app3", "apps", "application",
+    "api", "api1", "api2", "api3", "api4", "apiv2", "apiv3",
+    "rest", "graphql", "grpc", "ws", "websocket", "wss",
+    "web", "web1", "web2", "webapp", "www-api",
+    "portal", "my", "myaccount", "account", "accounts", "profile",
+    "login", "signin", "sso", "auth", "oauth", "oauth2", "saml", "cas", "oidc",
+    "register", "signup", "join", "invite",
+    "admin", "admin1", "admin2", "administrator", "adm", "manage", "manager",
+    "panel", "cpanel", "whm", "plesk", "webmin", "cockpit", "directadmin",
+    "dashboard", "dash", "console", "control", "controlpanel",
+    "cms", "wp", "wordpress", "blog", "news", "press", "editorial",
+    "joomla", "drupal", "magento", "shopify", "woocommerce", "prestashop",
+    "forum", "forums", "community", "discuss", "discourse", "vbulletin",
+    "wiki", "docs", "doc", "documentation", "help", "support", "kb",
+    "knowledgebase", "faq", "howto",
+    "status", "uptime", "health", "healthcheck", "ping", "heartbeat",
+
+    # --- Development ---
+    "dev", "dev1", "dev2", "dev3", "dev4", "develop", "development",
+    "stage", "staging", "stg", "stag", "preprod", "pre-prod",
+    "test", "testing", "test1", "test2", "test3", "test4",
+    "qa", "qa1", "qa2", "uat", "sandbox", "demo", "preview", "trial",
+    "beta", "alpha", "canary", "nightly", "experimental", "edge",
+    "prod", "production", "live", "release",
+    "local", "localhost", "devbox",
+    "ci", "cd", "build", "builder", "jenkins", "bamboo", "teamcity", "drone",
+    "git", "gitlab", "github", "bitbucket", "svn", "repo", "repos", "repository",
+    "code", "source", "src", "codereview", "review", "gerrit",
+    "docker", "registry", "harbor", "container", "k8s", "kubernetes", "rancher",
+    "terraform", "ansible", "puppet", "chef", "salt", "saltstack",
+    "sonar", "sonarqube", "nexus", "artifactory", "maven", "npm", "pypi",
+    "jira", "confluence", "redmine", "bugzilla", "mantis", "youtrack",
+    "argocd", "argo", "flux", "spinnaker", "octopus",
+
+    # --- E-commerce / Business ---
+    "shop", "shop1", "store", "store1", "ecommerce", "cart", "checkout",
+    "order", "orders", "catalog", "inventory", "product", "products",
+    "pay", "payment", "payments", "billing", "invoice", "invoices", "stripe",
+    "crm", "erp", "sap", "salesforce", "hubspot", "zoho",
+    "hr", "careers", "jobs", "recruit", "hiring", "talent", "workday",
+    "marketing", "campaign", "promo", "newsletter", "mailer", "mailchimp",
+    "partner", "partners", "affiliate", "affiliates", "reseller", "dealer",
+    "vendor", "vendors", "supplier", "procurement",
+    "client", "clients", "customer", "customers", "member", "members",
+    "booking", "reservation", "reservations", "schedule", "appointment",
+
+    # --- CDN / Media ---
+    "cdn", "cdn1", "cdn2", "cdn3", "cdn4",
+    "static", "static1", "static2", "assets", "asset",
+    "media", "media1", "media2", "img", "img1", "img2",
+    "images", "image", "photo", "photos", "pic", "pics", "gallery",
+    "video", "videos", "stream", "streaming", "vod", "live", "broadcast",
+    "download", "downloads", "dl", "mirror", "mirrors",
+    "upload", "uploads", "dropbox",
+    "storage", "s3", "blob", "bucket", "object", "objects",
+
+    # --- Networking / VPN ---
+    "vpn", "vpn1", "vpn2", "vpn3", "openvpn", "wireguard", "ipsec",
+    "remote", "remoteaccess", "rdp", "rdg", "rds", "citrix", "vmware", "horizon",
+    "gateway", "gw", "gw1", "gw2", "gw3",
+    "proxy", "proxy1", "proxy2", "proxy3", "squid", "forward",
+    "firewall", "fw", "fw1", "fw2", "waf",
+    "router", "router1", "switch", "switch1", "core", "core1",
+    "lb", "lb1", "lb2", "loadbalancer", "haproxy", "nginx", "traefik", "envoy",
+    "nat", "tunnel", "ztna", "zerotrust",
+    "wifi", "wireless", "radius", "captive",
+
+    # --- Database ---
+    "db", "db1", "db2", "db3", "db4",
+    "database", "mysql", "mysql1", "postgres", "postgresql", "pgsql",
+    "mongo", "mongodb", "redis", "redis1", "memcached", "memcache",
+    "elastic", "elasticsearch", "es", "es1", "kibana", "logstash",
+    "cassandra", "couchdb", "couchbase", "neo4j", "influx", "influxdb",
+    "sql", "mssql", "oracle", "mariadb", "sqlite",
+    "phpmyadmin", "pgadmin", "adminer", "dbeaver",
+    "clickhouse", "timescale", "cockroachdb", "vitess",
+
+    # --- Monitoring / Logging ---
+    "monitor", "monitoring", "nagios", "zabbix", "cacti", "prtg", "icinga",
+    "grafana", "prometheus", "datadog", "newrelic", "dynatrace",
+    "log", "logs", "logging", "syslog", "graylog", "splunk", "elk",
+    "sentry", "apm", "trace", "tracing", "jaeger", "zipkin", "tempo",
+    "alert", "alerts", "alertmanager", "notify", "notification", "notifications",
+    "pagerduty", "opsgenie", "victorops",
+
+    # --- Security ---
+    "secure", "security", "sec", "infosec", "cybersec",
+    "ssl", "tls", "cert", "certs", "certificate", "pki", "ca", "acme",
+    "vault", "secrets", "keystore", "hsm", "kms",
+    "scan", "scanner", "audit", "compliance", "pentest",
+    "ids", "ips", "siem", "soar",
+    "antivirus", "av", "edr", "xdr", "crowdstrike",
+    "backup", "bak", "backups", "dr", "recovery", "archive",
+    "mfa", "2fa", "totp", "yubikey",
+
+    # --- Communication ---
+    "chat", "im", "messenger", "slack", "teams", "mattermost", "rocketchat",
+    "voip", "sip", "pbx", "asterisk", "freeswitch", "phone", "tel",
+    "meet", "meeting", "zoom", "conference", "webex", "jitsi",
+    "calendar", "cal", "ical",
+    "sms", "text", "push",
+
+    # --- Analytics / Reporting ---
+    "analytics", "stats", "statistics", "metrics", "telemetry",
+    "report", "reports", "reporting", "bi",
+    "tableau", "looker", "metabase", "redash", "superset",
+    "track", "tracker", "tracking", "matomo", "piwik",
+    "pixel", "tag", "gtm", "segment",
+
+    # --- Services / Internal ---
+    "internal", "intranet", "corp", "corporate", "enterprise",
+    "office", "o365", "outlook", "sharepoint", "onedrive",
+    "ad", "ldap", "kerberos", "dc", "dc1", "dc2", "dc3",
+    "ntp", "ntp1", "time", "snmp", "snmp1",
+    "tftp", "pxe", "dhcp", "dhcp1",
+    "print", "printer", "printers", "cups",
+    "share", "smb", "nfs", "cifs", "samba", "fileserver",
+    "ilo", "idrac", "ipmi", "bmc", "mgmt", "management", "oob",
+
+    # --- Cloud / SaaS ---
+    "cloud", "cloud1", "cloud2", "aws", "azure", "gcp", "gcloud", "oci",
+    "lambda", "functions", "serverless", "faas",
+    "ecs", "eks", "aks", "gke", "openshift", "nomad",
+    "ec2", "compute", "vm", "vm1", "vm2", "vps", "instance",
+    "rds", "aurora", "dynamodb", "cosmosdb", "spanner",
+    "sqs", "sns", "pubsub", "kafka", "rabbitmq", "mq", "activemq", "nats",
+    "cloudfront", "akamai", "fastly", "cloudflare",
+
+    # --- Geographic / Locale ---
+    "us", "eu", "uk", "de", "fr", "jp", "au", "ca", "br", "in", "cn", "kr",
+    "sg", "nl", "se", "ch", "es", "it", "ru", "za", "mx", "ar",
+    "east", "west", "north", "south", "central",
+    "us-east", "us-east-1", "us-west", "us-west-1",
+    "eu-west", "eu-west-1", "eu-central", "ap-southeast", "ap-northeast",
+    "nyc", "nyc1", "sfo", "sfo1", "lax", "lon", "lon1",
+    "fra", "ams", "tok", "sgp", "syd", "mum", "bom",
+
+    # --- Miscellaneous ---
+    "old", "new", "legacy", "v1", "v2", "v3", "v4",
+    "temp", "tmp", "scratch", "disposable",
+    "www-old", "www-new", "www-dev", "www-staging", "www-test",
+    "m", "mobile", "mobi", "responsive",
+    "wap", "pda", "tablet",
+    "xml", "rss", "feed", "atom", "json",
+    "sitemap", "robots", "crawl", "spider",
+    "search", "solr", "lucene", "opensearch", "algolia",
+    "map", "maps", "geo", "gis", "location", "places",
+    "survey", "surveys", "forms", "form", "typeform",
+    "ticket", "tickets", "helpdesk", "servicedesk", "zendesk", "freshdesk",
+    "learn", "lms", "training", "education", "courses", "academy", "school",
+    "lab", "labs", "research", "science", "experiment",
+    "data", "dataset", "warehouse", "lake", "etl", "pipeline", "airflow",
+    "cron", "scheduler", "worker", "workers", "queue", "celery", "sidekiq",
+    "hook", "hooks", "webhook", "webhooks", "callback", "event", "events",
+    "socket", "io", "realtime", "sse", "comet",
+    "proxy-us", "proxy-eu", "proxy-asia",
+    "node", "node1", "node2", "node3", "node4", "node5",
+    "cluster", "cluster1", "master", "slave", "replica",
+    "primary", "secondary", "standby", "failover", "hot-standby",
+    "a", "b", "c", "d", "e", "f",
+    "origin", "origin1",
+    "public", "private", "restricted", "confidential",
+    "sandbox1", "sandbox2", "sandbox3",
+    "preview1", "preview2",
+    "api-dev", "api-staging", "api-prod", "api-test", "api-v2", "api-v3",
+    "app-dev", "app-staging", "app-prod", "app-test",
+    "docs-dev", "docs-staging", "docs-prod",
+    "admin-dev", "admin-staging", "admin-prod",
+
+    # --- Extra common ---
+    "go", "link", "links", "url", "short", "redirect",
+    "svc", "service", "services", "microservice",
+    "backend", "frontend", "bff", "ui", "ux",
+    "ingest", "collect", "receiver", "sink",
+    "batch", "job", "jobs", "task", "tasks",
+    "cache", "varnish", "squid-cache",
+    "config", "configuration", "settings", "env",
+    "repo1", "repo2", "scm", "version",
+    "notify1", "mailer1", "bounce",
+    "error", "errors", "exception", "crash",
+    "debug", "devtools", "inspect", "profiler",
+    "stage1", "stage2", "uat1", "uat2",
+    "api-internal", "api-public", "api-gateway",
+    "graphql-dev", "graphql-staging",
+    "auth-dev", "auth-staging", "auth-prod",
+    "idp", "identity", "passport",
+    "token", "jwt", "session", "sessions",
+    "asset1", "asset2", "res", "resources",
+    "dist", "pkg", "package", "packages", "releases",
+    "snap", "snapshot", "nightly-build",
+    "canary1", "canary2", "rollout",
+    "green", "blue", "blue-green",
+    "mesh", "istio", "consul", "linkerd",
+    "observability", "o11y", "metrics1",
+    "cost", "finance", "accounting",
+    "legal", "compliance1", "gdpr", "privacy",
+    "docs-api", "developer", "developers", "devportal",
+    "hub", "marketplace", "exchange1",
+    "tenant", "multi", "saas",
+    "onboard", "onboarding", "setup", "wizard",
+    "export", "import", "sync", "replication",
+    "notify-dev", "notify-staging",
+]
+
+# De-duplicate while preserving order
+_seen: set[str] = set()
+_unique: list[str] = []
+for _prefix in SUBDOMAIN_PREFIXES:
+    if _prefix not in _seen:
+        _seen.add(_prefix)
+        _unique.append(_prefix)
+SUBDOMAIN_PREFIXES = _unique
